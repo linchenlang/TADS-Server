@@ -161,9 +161,18 @@ pyinstaller --onefile --windowed --icon=ic_directions_train_128_28252.ico \
 - ✅ **允许**：个人学习、局域网小团队非盈利部署、二次开发并开源。
 - ❌ **禁止**：直接用于商业售卖或闭源商业分发（如有商用需求，请联系 QS Studio 获取商业授权）。
 
+---
+
+### 联系方式
+QS Studio CEO：linchenlang@outlook.com
+
+
 **特别鸣谢**：
 - [RailGo](https://api.railgo.dev/) 团队提供的外部实时数据接口支持。
 - 所有为 TADS 提出建议和测试的社区开发者。
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/ec1120ff-fbe9-4fae-800a-136bdc352387" />
+
 
 <div align="center">
   <br>
